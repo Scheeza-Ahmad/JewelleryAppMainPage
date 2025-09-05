@@ -1,6 +1,7 @@
 import 'package:flutter/material.dart';
 import 'package:jewellery/utils/String_utils.dart';
 import 'package:jewellery/widgets/custom_button.dart';
+import 'package:jewellery/widgets/custom_card.dart';
 import 'package:jewellery/widgets/custom_category.dart';
 import 'package:jewellery/widgets/custom_heading.dart';
 import 'package:jewellery/widgets/custom_scroll.dart';
@@ -126,6 +127,10 @@ class MyApp extends StatelessWidget {
                         text: 'BANGLES',
                         image: 'assets/images/bangles.png',
                       ),
+                      CustomCategory(
+                        text: 'DEALS',
+                        image: 'assets/images/deals.png',
+                      ),
                     ],
                   ),
                 ),
@@ -201,6 +206,101 @@ class MyApp extends StatelessWidget {
                         ontap: () {
                           print('All');
                         },
+                      ),
+                      SizedBox(width: 8),
+
+                      CustomButton(
+                        text: 'Sale',
+                        width: 70,
+                        borderclr: Colors.black,
+
+                        color: Colors.white,
+                        btntextclr: Colors.black,
+
+                        ontap: () {
+                          print('All');
+                        },
+                      ),
+                    ],
+                  ),
+                ),
+                SizedBox(height: 18),
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: [
+                      CustomCard(
+                        name: 'Name Earings',
+                        price: '700',
+                        image: 'assets/images/name.png',
+                      ),
+                      SizedBox(width: 5),
+                      CustomCard(
+                        name: 'HandChain bracelet',
+                        price: '400',
+                        image: 'assets/images/handchain.png',
+                      ),
+                    ],
+                  ),
+                ),
+                SizedBox(height: 12),
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: [
+                      CustomCard(
+                        name: 'Rose Gold Earings',
+                        price: '900',
+                        image: 'assets/images/rose.png',
+                      ),
+                      SizedBox(width: 5),
+
+                      CustomCard(
+                        name: 'Pearl Bracelet',
+                        price: '550',
+                        image: 'assets/images/pearl.png',
+                      ),
+                    ],
+                  ),
+                ),
+                SizedBox(height: 12),
+
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: [
+                      CustomCard(
+                        name: 'Pearl Necklace',
+                        price: '600',
+                        image: 'assets/images/nacklace.png',
+                      ),
+                      SizedBox(width: 5),
+
+                      CustomCard(
+                        name: 'Solitaire Ring',
+                        price: '1000',
+                        image: 'assets/images/solatire.png',
+                      ),
+                    ],
+                  ),
+                ),
+                SizedBox(height: 12),
+
+                SingleChildScrollView(
+                  scrollDirection: Axis.horizontal,
+                  child: Row(
+                    children: [
+                      CustomCard(
+                        name: 'Couple Bracelet',
+                        price: '1200',
+                        image: 'assets/images/couple.png',
+                      ),
+                      SizedBox(width: 5),
+
+                      CustomCard(
+                        name: 'FriendShip Band',
+                        price: '400',
+                        image: 'assets/images/friendship.png',
                       ),
                     ],
                   ),
